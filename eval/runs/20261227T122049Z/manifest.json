@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-27T12:20:49.361362+00:00",
+  "document_sha256": "dc1511fce900d5df2fb1f4caa1e4f08f72835d44ce085060f8239a2eb1e69ea5",
+  "questions_sha256": "eb893ff68a22683087ca5f79e230f43f540b4ed490c77dac612d3ae943f3056d",
+  "model": "qwen3:1.7b",
+  "model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "hardware": "macOS-27.3.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "logical_cpus": 10,
+  "system_ram_gib": 24.0,
+  "variants": [
+    "baseline",
+    "bm25"
+  ],
+  "k": 6,
+  "protocol": "Alternating A/B order per question; warm model, no history; same prompt/model/chunks/context/seed; only retrieval scoring differs"
+}

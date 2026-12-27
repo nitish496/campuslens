@@ -1,0 +1,87 @@
+:root{color-scheme:light;--paper:#f6f3eb;--ink:#172c35;--muted:#5b6157;--line:#d0d0c3;--accent:#205648;--archive:#e9e8df;--white:#fffefb;font-family:Inter,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;background:var(--paper);color:var(--ink);font-size:16px}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;flex-direction:column}a{color:inherit;text-underline-offset:4px}button,textarea,select{font:inherit;color:inherit}button,select{cursor:pointer}button:disabled{cursor:default;opacity:.5}[hidden]{display:none!important}::selection{background:#c8e3d5;color:#143529}:focus-visible{outline:3px solid #276a50;outline-offset:4px}.skip{position:absolute;left:20px;top:-100px;background:#fff;padding:12px;z-index:100}.skip:focus{top:12px}
+.masthead{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;min-height:76px;padding:0 clamp(24px,4vw,68px);border-bottom:1px solid var(--line);gap:20px}.wordmark{font-family:Georgia,"Times New Roman",serif;font-size:32px;font-weight:700;letter-spacing:-.045em;text-decoration:none;line-height:1}.wordmark span:not(.wordmark-period){font-weight:400}.wordmark-period{color:var(--accent)}.header-caption{font-size:13px;text-align:center;letter-spacing:.07em;color:var(--muted)}.connection{justify-self:end;display:flex;gap:12px;align-items:center;min-width:0;font-size:12px;font-weight:600}#health{display:flex;gap:8px;align-items:center}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#a56d22;flex:none}.dot.live{background:#24704e}.dot.error{background:#9e3c34}#health-retry{border:0;background:none;text-decoration:underline;padding:8px}
+.desk{flex:1;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(340px,.88fr);min-height:calc(100vh - 142px);max-width:1680px;width:100%;margin:auto}.writing{padding:clamp(34px,5vw,78px) clamp(26px,6vw,99px) 48px clamp(24px,5vw,84px)}.heading h1{font-family:Georgia,"New York",serif;font-size:clamp(3.6rem,7vw,6.4rem);line-height:.99;letter-spacing:-.047em;font-weight:400;margin:0 0 22px}.heading h1 em{font-weight:400;color:var(--accent)}.heading p{font-size:16px;line-height:1.55;color:var(--muted);max-width:37ch;margin:0 0 35px}
+#ask-form{border-top:1px solid var(--ink);padding-top:17px}#ask-form>label{display:block;font-size:13px;font-weight:650;letter-spacing:.035em;margin-bottom:13px}.question-editor{position:relative;background:var(--white);border:1px solid #a5aa9e;transition:border-color .2s}.question-editor:focus-within{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:2px}textarea{resize:vertical;min-height:112px;padding:20px 20px 32px;width:100%;border:0;background:transparent;line-height:1.6;font-size:17px;outline:none!important}textarea::placeholder{color:#6b7068}#count{position:absolute;right:13px;bottom:10px;font-size:11px;font-variant-numeric:tabular-nums;color:var(--muted)}.composer-actions{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:14px}.mode{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted);min-width:0}.mode select{background:transparent;border:0;border-bottom:1px solid var(--line);padding:8px 4px;font-size:13px;max-width:100%;font-weight:600;color:var(--ink)}#submit{background:var(--accent);color:#fff;border:1px solid var(--accent);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:13px 18px;font-size:14px;font-weight:650;min-height:48px;transition:background .2s}#submit:hover:not(:disabled){background:#0c3327}#submit svg,.document-link svg,.paper-open svg{width:18px;height:18px;flex:none}.hint{font-size:12px;line-height:1.6;color:var(--muted);display:flex;justify-content:space-between;gap:10px;margin:13px 0 0}.hint span{white-space:nowrap}
+#result{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;scroll-margin-top:16px}.result-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.result-head h2{font-family:Georgia,serif;font-size:25px;font-weight:400;margin:0}.status{font-size:12px;color:var(--muted);font-weight:600}.status.cited{color:var(--accent)}.status.error,.status.abstention{color:#903d27}.answer{font-family:Georgia,serif;font-size:clamp(1.4rem,2vw,1.9rem);line-height:1.46;white-space:pre-wrap;margin:20px 0 14px;overflow-wrap:anywhere}.answer.placeholder{color:#65685e;font-size:22px;font-style:italic}.answer-hint{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 15px}.source-jump{font-size:13px;color:var(--accent);font-weight:650}.result-metrics{display:flex;flex-wrap:wrap;gap:0;margin-top:20px;border-top:1px solid var(--line);padding-top:12px;font-size:11px;color:var(--muted)}.result-metrics span:not(:last-child)::after{content:" / ";padding:0 9px;color:#85887c}#retrieval-details{font-size:12px;color:var(--muted);margin:12px 0}.result-metrics+div p{overflow-wrap:anywhere}#loading-line{overflow:hidden;height:2px;background:#d7dfd4;margin-top:15px}#loading-line span{display:block;background:var(--accent);width:38%;height:100%;animation:search 1.2s ease-in-out infinite alternate}@keyframes search{from{transform:translateX(-100%)}to{transform:translateX(265%)}}
+.archive{background:var(--archive);border-left:1px solid var(--line);padding:clamp(28px,4vw,54px);overflow:hidden}.archive-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:18px;border-bottom:1px solid #b9bdb0}.archive-head h2{font-family:Georgia,serif;font-weight:400;font-size:23px;margin:0}#source-count{font-size:10px;letter-spacing:.07em;color:var(--muted);white-space:nowrap}.source-title{margin:28px 0 24px}.source-title>span{font-size:11px;font-weight:650;letter-spacing:.11em;color:var(--muted)}.source-title h3{font-family:Georgia,serif;font-size:clamp(1.6rem,2.65vw,2.5rem);font-weight:400;line-height:1.12;margin:10px 0 12px;letter-spacing:-.025em}.source-title p{font-size:12px;color:var(--muted);margin:0}.separator{margin:0 8px;color:#6a7064}.folio{display:flex;flex-direction:column;align-items:center;position:relative;margin-bottom:20px}.paper{position:relative;display:block;width:min(100%,350px);background:#fff;box-shadow:0 5px 20px #282c2020;border:1px solid #c2c2b5;text-decoration:none;transition:transform .25s ease-out;overflow:hidden}.paper:hover{transform:translateY(-3px)}.paper img{width:100%;height:auto;display:block}.paper-open{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--ink);color:#fff;padding:11px 15px;font-size:12px;font-weight:600}.folio-note{font-size:11px;color:var(--muted);padding-top:10px}.source{border-top:1px solid #b9bdb0;padding:17px 0}.source:first-child{animation:reveal .28s ease-out}@keyframes reveal{from{transform:translateY(5px);opacity:.75}to{transform:translateY(0);opacity:1}}.source-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;font-size:12px}.source-page{font-weight:650;color:var(--accent)}.source-id{display:block;font-size:10px;color:var(--muted);margin-top:4px}.source-link{font-size:12px;white-space:nowrap;color:var(--accent)}.quote{font-family:Georgia,serif;font-size:19px;line-height:1.5;margin:15px 0;padding:14px 15px;background:#f8f7ef;border:1px solid #cfd0c3;overflow-wrap:anywhere;white-space:pre-wrap}.source details{font-size:12px;color:var(--muted)}summary{cursor:pointer;font-weight:600}details p{line-height:1.65;overflow-wrap:anywhere;white-space:pre-wrap}.empty{border-top:1px solid #b9bdb0;padding-top:16px;color:var(--muted);font-size:12px}.empty-icon{display:none}.empty strong,.empty small{display:block;line-height:1.6}.empty small{font-size:12px}.document-link{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #b9bdb0;margin-top:22px;padding:14px 0;font-size:13px;font-weight:650;text-decoration:none;color:var(--accent)}.document-link:hover{text-decoration:underline}.caution{font-size:12px;line-height:1.6;color:var(--muted);margin:0}footer{display:flex;justify-content:space-between;gap:15px;padding:20px clamp(24px,4vw,68px);border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.5}footer strong{color:var(--ink);font-weight:650}
+@media(max-width:850px){.masthead{grid-template-columns:1fr auto;min-height:64px}.header-caption{display:none}.desk{grid-template-columns:1fr}.writing{padding:32px 26px 40px}.heading h1{font-size:clamp(3.6rem,10vw,5.5rem)}.archive{border-left:0;border-top:1px solid var(--line);padding:28px 26px}.paper{width:min(100%,380px)}.folio{align-items:flex-start}.source-title h3{font-size:30px}footer{flex-direction:column;gap:5px}}
+@media(max-width:430px){.masthead{padding:0 18px;gap:14px}.wordmark{font-size:27px}.connection{font-size:11px;gap:6px}.writing,.archive{padding-left:18px;padding-right:18px}.heading h1{font-size:3.6rem}.heading p{font-size:15px;margin-bottom:26px}.hint{display:block}.hint span{display:block;margin-top:3px}.mode{flex-direction:column;align-items:flex-start;gap:1px}.mode select{max-width:148px}#submit{gap:10px;padding:13px 14px;white-space:nowrap}.composer-actions{gap:8px}.answer{font-size:23px}.answer.placeholder{font-size:20px}.archive-head h2{font-size:22px}footer{padding:18px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Photo edition: archival architecture is atmospheric, never part of the source. */
+.photo-look .archive{position:relative;background:#132a33;color:#f6f3eb;isolation:isolate}.photo-look .archive::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(150deg,rgba(17,38,50,.67),rgba(17,38,50,.87)),url("/reading-room-original.jpg") center/cover no-repeat}.photo-look .archive-head,.photo-look .empty,.photo-look .document-link,.photo-look .source{border-color:#658078}.photo-look .archive #source-count,.photo-look .source-title>span,.photo-look .source-title p,.photo-look .folio-note,.photo-look .empty,.photo-look .caution,.photo-look .source-id,.photo-look .source details{color:#d1ddd4}.photo-look .archive .document-link,.photo-look .archive .source-link,.photo-look .archive .source-page{color:#c6e2d3}.photo-look .paper{box-shadow:0 14px 36px #06141cb0;border-color:#b5c2b8}.photo-look .quote{background:#f6f3eb;color:#172c35}.photo-look .archive .separator{color:#a5b8af}.photo-look .archive :focus-visible{outline-color:#c6e2d3}
+
+/* Immersive archive: photographic background covers the entire visual field.
+   The local PNG text layer is an untouched high-resolution PDF raster. */
+.immersive{--ink:#f9f6ed;--muted:#e0e8e5;--line:#91a3a1;--accent:#bce4d1;color:var(--ink);background:#122632 url("/reading-room-original.jpg") center/cover no-repeat;position:relative;isolation:isolate}
+.immersive::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(108deg,#071c29b8 0%,#0c2632b0 52%,#112b36d1 100%)}
+.immersive .masthead{border-color:#9eaea966;background:#10263238}
+.immersive .wordmark-period,.immersive .heading h1 em{color:#bde7d3}
+.immersive .header-caption,.immersive footer{color:#e0e8e5}
+.immersive .dot.live{background:#abdfb8}
+.immersive .writing{background:#10242c28;padding-top:clamp(34px,4vw,62px)}
+.immersive .heading h1{font-size:clamp(3.6rem,7vw,6.4rem)}
+.immersive #ask-form{border-color:#bdccc5}
+.immersive .question-editor{background:#faf8f0;color:#162e37;border:1px solid #d4ddd5}
+.immersive .question-editor:focus-within{outline-color:#c0e4cd;border-color:#c0e4cd}
+.immersive textarea{color:#162e37}.immersive textarea::placeholder,.immersive #count{color:#596a68}
+.immersive .mode select{color:#f9f6ed;background:#19323c;border-bottom-color:#829996}
+.immersive #submit{color:#16362c;background:#c2e6d0;border-color:#c2e6d0}
+.immersive #submit:hover:not(:disabled){background:#ddf1e2}
+.immersive .answer.placeholder,.immersive .answer-hint{color:#e0e8e5}
+.immersive .status.error,.immersive .status.abstention{color:#f8bca9}
+.immersive .status.cited,.immersive .source-jump{color:#bde7d3}
+.immersive .archive{background:#11263220;color:#f9f6ed;border-color:#b4c4be65}
+.immersive .archive::before{display:none}
+.immersive .archive .paper{width:min(100%,445px);background:#fff;box-shadow:0 10px 32px #02131d80}
+.immersive .paper-open{background:#132c36;color:#fff}.immersive .skip{color:#132c36;background:#f9f6ed}.immersive .paper img{width:100%;height:auto;filter:none;opacity:1;image-rendering:auto}
+.immersive .source-title{margin:19px 0 16px}
+.immersive .source-title h3{font-size:clamp(1.55rem,2.2vw,2.2rem)}
+.immersive .archive .folio{margin-top:14px}
+.immersive .preview-page{display:inline-block;min-height:40px;margin:10px 0 0;padding:7px 12px;border:1px solid #a5c8b7;background:#132f39;color:#e2f3e9;font-size:13px;text-align:left}
+.immersive footer{border-color:#a4b7ae65;background:#0c202a88}.immersive footer strong{color:#fff}
+.immersive :focus-visible{outline-color:#c8eddb}
+@media(max-width:850px){.immersive{background-attachment:scroll}.immersive .archive{border-top:1px solid #b4c4be65}.immersive .heading h1{font-size:clamp(3.6rem,10vw,5.5rem)}}
+
+/* V3: readable library architecture instead of a murky texture. Preserve V2 as ?v=2. */
+.clear-archive{background-image:url("/reading-room-original.jpg");background-position:center 44%}
+.clear-archive::before{background:linear-gradient(112deg,#071c29a1 0%,#112b3680 53%,#122632a6 100%)}
+.clear-archive .masthead{background:#0b2535a8}
+.clear-archive .writing{background:#10242c32}
+.clear-archive .archive{background:#0b233349}
+.clear-archive .heading h1,.clear-archive .heading p,.clear-archive .archive-head,.clear-archive .source-title,.clear-archive .result-head,.clear-archive .answer,.clear-archive .answer-hint,.clear-archive .hint,.clear-archive .caution,.clear-archive .empty,.clear-archive .folio-note{text-shadow:0 1px 3px #061923,0 0 9px #071d29}
+.clear-archive .source-head,.clear-archive .source details{background:#102a35b3;padding:8px}
+.clear-archive .quote,.clear-archive #submit{ text-shadow:none }
+
+/* V4: uninterrupted background and typographic rhythm, without section borders. */
+.seamless-archive .masthead,.seamless-archive .archive,.seamless-archive #ask-form,.seamless-archive #result,.seamless-archive .archive-head,.seamless-archive .source,.seamless-archive .empty,.seamless-archive .document-link,.seamless-archive .result-metrics,.seamless-archive footer{border:0}
+.seamless-archive .writing,.seamless-archive .archive{background:transparent}
+.seamless-archive .masthead{background:linear-gradient(180deg,#0b253588,transparent)}
+.seamless-archive .question-editor{border:0}
+.seamless-archive .question-editor:focus-within{outline:2px solid #c0e4cd;outline-offset:4px}
+.seamless-archive .mode select{border:0}
+.seamless-archive .archive-head{padding-bottom:4px}
+.seamless-archive #ask-form{padding-top:0;margin-top:24px}
+.seamless-archive #result{margin-top:42px;padding-top:0}
+.seamless-archive .source{padding:16px 0 20px}
+.seamless-archive .source-head,.seamless-archive .source details{background:transparent}
+.seamless-archive .preview-page{border:0;background:#122d378a}
+.seamless-archive .quote{border:0}
+.seamless-archive footer{background:linear-gradient(0deg,#081f2c95,transparent)}
+
+/* V5: original 3098 x 3600 photograph, untouched pixels, no filter or blur. */
+.sharp-archive{background-image:url("/reading-room-original.jpg");background-position:center 44%;background-size:cover}
+.sharp-archive::before{background:linear-gradient(112deg,rgba(7,28,41,.61) 0%,rgba(17,43,54,.48) 53%,rgba(18,38,50,.58) 100%)}
+
+/* V6: quiet reading desk; essential controls, citation and source identity remain. */
+.quiet-archive .header-caption,.quiet-archive footer,.quiet-archive #count,.quiet-archive .source-title .separator,.quiet-archive #passages,.quiet-archive .document-link,.quiet-archive .empty, .quiet-archive .archive:not(:has(.source)) #source-count,.quiet-archive .archive:not(:has(.source)) .caution{display:none}
+.quiet-archive #question-help,.quiet-archive .mode>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.quiet-archive #result-status:not(.pending):not(.cited):not(.abstention):not(.error){visibility:hidden}
+.quiet-archive .masthead{grid-template-columns:1fr auto}
+.quiet-archive .heading p{margin-bottom:26px}
+.quiet-archive .composer-actions{margin-bottom:0}
+.quiet-archive #result{margin-top:44px}
+.quiet-archive .source-title{margin-top:14px}
+.quiet-archive .quote{font-size:19px}
+.quiet-archive .desk{min-height:calc(100vh - 76px)}

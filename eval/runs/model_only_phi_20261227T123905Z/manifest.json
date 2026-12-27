@@ -1,0 +1,35 @@
+{
+  "experiment": "post-baseline model-only development experiment using same already-exposed 25 questions; not held-out generalization",
+  "comparison_to": "eval/runs/20261227T122049Z BM25 condition",
+  "timestamp_utc": "2026-12-27T12:39:05.853859+00:00",
+  "document_sha256": "dc1511fce900d5df2fb1f4caa1e4f08f72835d44ce085060f8239a2eb1e69ea5",
+  "questions_sha256": "eb893ff68a22683087ca5f79e230f43f540b4ed490c77dac612d3ae943f3056d",
+  "rag_py_sha256": "d5fba3fb8e20b72bb2738f31f14c2f7d69a7d6a4641e58a212bfedab31e8d898",
+  "model": "phi3.5:3.8b-mini-instruct-q4_K_M",
+  "model_digest": "57096159698481b47ea17995d1a71f28eea1e26fc801df39a841b29badb4aa63",
+  "model_parameter_count": 3821079648,
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "phi3",
+    "families": [
+      "phi3"
+    ],
+    "parameter_size": "3.8B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 131072,
+    "embedding_length": 3072
+  },
+  "license": "MIT (official Microsoft model/Ollama registry)",
+  "capabilities": [
+    "completion"
+  ],
+  "compatibility": "think:false omitted only for nonthinking Phi model; no reasoning mode introduced",
+  "hardware": "macOS-27.3.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "logical_cpus": 10,
+  "system_ram_gib": 24.0,
+  "variant": "bm25_fixed",
+  "k": 6,
+  "protocol": "Only model changed; same original retrieval, prompt, JSON schema, exact-quote validation, context, seed and chunking. Warm model; no other inference. This sequential model experiment is not interleaved with the earlier run."
+}

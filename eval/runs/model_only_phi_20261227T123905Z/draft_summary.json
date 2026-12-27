@@ -1,0 +1,44 @@
+{
+  "review_status": "AI-assisted provisional grades; candidate confirmation required",
+  "run_id": "model_only_phi_20261227T123905Z",
+  "n": 25,
+  "accuracy_correct": 5,
+  "accuracy_pct": 20,
+  "hallucinated_count": 5,
+  "hallucinated_pct_all": 20,
+  "hallucinated_pct_answered": 71.43,
+  "citation_correct_pct": 20,
+  "mean_response_seconds": 19.799,
+  "median_response_seconds": 17.257,
+  "mean_loaded_model_mib": 5436.84,
+  "mean_model_vram_mib": 5436.84,
+  "mean_app_rss_mib": 25.762,
+  "visible_answered_count": 7,
+  "runtime_error_count": 0,
+  "reason_counts": {
+    "answered": 7,
+    "invalid_citation": 6,
+    "invalid_quote": 8,
+    "model_abstained": 4
+  },
+  "route_counts": {
+    "model_only": 25
+  },
+  "mean_latency_by_route": {
+    "model_only": 19.799
+  },
+  "category_results": {
+    "easy": {
+      "correct": 1,
+      "n": 10
+    },
+    "hard": {
+      "correct": 0,
+      "n": 10
+    },
+    "absent": {
+      "correct": 4,
+      "n": 5
+    }
+  }
+}

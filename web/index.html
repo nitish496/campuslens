@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CampusLens — Research desk</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script><script src="/folio.js" defer></script></head>
+<body class="photo-look immersive clear-archive seamless-archive sharp-archive quiet-archive">
+<a class="skip" href="#query">Skip to question</a>
+<header class="masthead">
+<a class="wordmark" href="/">Campus<span>Lens</span><span class="wordmark-period">.</span></a>
+<div class="header-caption">Private curriculum research</div>
+<div class="connection"><span id="health" role="status" aria-live="polite"><span id="health-dot" class="dot checking" aria-hidden="true"></span><span id="health-text">Checking local model…</span></span><button id="health-retry" type="button" hidden>Retry</button></div>
+</header>
+<main id="query" class="desk">
+<section class="writing" aria-labelledby="desk-title">
+<div class="heading"><h1 id="desk-title">Read between<br>the <em>lines.</em></h1><p>Ask a question. Follow the evidence.</p></div>
+<form id="ask-form">
+<label for="question">Your question</label>
+<div class="question-editor"><textarea id="question" rows="3" maxlength="1000" required aria-describedby="question-help" placeholder="What would you like to understand?"></textarea><span id="count" aria-hidden="true">0/1000</span></div>
+<div class="composer-actions"><label for="variant" class="mode"><span>Method</span><select id="variant"><option value="bm25">Hybrid</option><option value="baseline">Original retrieval</option></select></label><button id="submit" type="submit" disabled aria-describedby="health">Find answer <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<p id="question-help" class="hint">Course codes improve precision. <span>⌘/Ctrl + Enter to send</span></p>
+</form>
+<section id="result" aria-labelledby="answer-heading" aria-busy="false">
+<div class="result-head"><h2 id="answer-heading" tabindex="-1">Finding</h2><span id="result-status" class="status" role="status" aria-live="polite">Ready</span></div>
+<div id="loading-line" hidden><span></span></div>
+<p id="answer" class="answer placeholder" aria-live="polite">Your answer will appear here.</p>
+<p id="answer-hint" class="answer-hint" hidden></p><a href="#evidence-heading" id="source-jump" hidden class="source-jump"></a>
+<div id="metrics-result" class="result-metrics" hidden></div><div id="retrieval-details" hidden></div>
+</section>
+</section>
+<aside class="archive" aria-labelledby="evidence-heading">
+<div class="archive-head"><h2 id="evidence-heading" tabindex="-1">The document</h2><span id="source-count">0 SOURCES</span></div>
+<div class="source-title"><span>SVNIT SURAT · 2024–25</span><h3>B.Tech.<br>Artificial Intelligence</h3><p><span id="pages">—</span> <span class="separator">/</span> <span id="passages">—</span></p></div>
+<div class="folio" id="folio"><a href="/curriculum.pdf" class="paper" target="_blank" rel="noopener" aria-label="Open complete curriculum PDF in new tab"><img src="/page-image/1.png" alt="Physical PDF page 1 of the official SVNIT B.Tech AI curriculum"><span class="paper-open">Open document <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><span class="folio-note">PDF page 1 · Open to zoom</span></div>
+<div id="sources" aria-live="polite"><div class="empty"><div><strong>Evidence appears after a question.</strong><small>Quotes link directly to their physical PDF page.</small></div></div></div>
+<a class="document-link" href="/curriculum.pdf" target="_blank" rel="noopener">Open complete PDF <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<p class="caution">Verify the quoted source.</p>
+</aside>
+</main>
+<footer><span><strong>On-device by design.</strong> No data leaves this desk.</span><span><span id="model-label">Qwen3 1.7B</span> · <span id="model-subtitle">Local fallback</span></span></footer>
+</body>
+</html>

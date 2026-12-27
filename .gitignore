@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/curriculum.pdf
+eval/runs/
+
+runtime.log
+server.pid
+
+.ui-qa/
+
+.local/
+data/page-image/
+.qa/

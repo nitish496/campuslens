@@ -1,0 +1,22 @@
+{
+  "experiment": "S1 structured fact layer post-baseline iterative development experiment on same exposed question set; not held-out generalization",
+  "comparison_to": "eval/runs/20261227T122049Z BM25 (same Qwen model; M1 Phi did not improve accuracy)",
+  "timestamp_utc": "2026-12-27T12:48:04.442708+00:00",
+  "document_sha256": "dc1511fce900d5df2fb1f4caa1e4f08f72835d44ce085060f8239a2eb1e69ea5",
+  "questions_sha256": "eb893ff68a22683087ca5f79e230f43f540b4ed490c77dac612d3ae943f3056d",
+  "rag_py_sha256": "d5fba3fb8e20b72bb2738f31f14c2f7d69a7d6a4641e58a212bfedab31e8d898",
+  "structured_py_sha256": "ce2fa1addcb1fdde6b86de7d08244e8241ef2f42f4181d5b821cd37cc24f65d4",
+  "model": "qwen3:1.7b",
+  "model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "model_parameter_count": 2031739904,
+  "hardware": "macOS-27.3.1-arm64-arm-64bit",
+  "system_ram_gib": 24.0,
+  "schema_counts": {
+    "detailed_courses": 44,
+    "overview_rows": 102,
+    "footnotes": 1
+  },
+  "variant": "bm25_structured",
+  "k": 6,
+  "protocol": "Structural layer changes: layout-aware typed records + course continuation grouping; schema-grounded facts, deterministic arithmetic, exact source evidence and missing-administrative-field guard; original BM25+same local model fallback unchanged. This is a bundled structural architecture experiment, not an isolated ablation of each component. No benchmark question IDs or expected answers are used by the parser/router, and all original results retained."
+}

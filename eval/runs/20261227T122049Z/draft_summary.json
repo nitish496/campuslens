@@ -1,0 +1,85 @@
+{
+  "review_status": "AI-assisted provisional grades; candidate must confirm. No generated values passed off as human evaluation.",
+  "run_id": "20261227T122049Z",
+  "excluded_interrupted_run": "20261227T121710Z (5 rows, candidate review not yet confirmed; not counted)",
+  "raw_rows": 50,
+  "unique_question_count": 25,
+  "variants": {
+    "baseline": {
+      "accuracy_correct": 5,
+      "n": 25,
+      "accuracy_pct": 20,
+      "hallucinated_count": 8,
+      "hallucinated_pct_all": 32,
+      "hallucinated_pct_answered": 72.73,
+      "citation_correct_pct": 20,
+      "mean_response_seconds": 5.78,
+      "median_response_seconds": 4.662,
+      "mean_loaded_model_mib": 2290.65,
+      "max_loaded_model_mib": 2290.65,
+      "mean_model_vram_mib": 2290.65,
+      "mean_app_rss_mib": 36.862,
+      "max_app_rss_mib": 60.73,
+      "visible_answered_count": 11,
+      "abstention_count": 14,
+      "reason_counts": {
+        "invalid_quote": 9,
+        "answered": 11,
+        "invalid_citation": 1,
+        "model_abstained": 4
+      },
+      "category_results": {
+        "easy": {
+          "correct": 3,
+          "n": 10
+        },
+        "hard": {
+          "correct": 0,
+          "n": 10
+        },
+        "absent": {
+          "correct": 2,
+          "n": 5
+        }
+      }
+    },
+    "bm25": {
+      "accuracy_correct": 5,
+      "n": 25,
+      "accuracy_pct": 20,
+      "hallucinated_count": 7,
+      "hallucinated_pct_all": 28,
+      "hallucinated_pct_answered": 77.78,
+      "citation_correct_pct": 20,
+      "mean_response_seconds": 5.857,
+      "median_response_seconds": 4.257,
+      "mean_loaded_model_mib": 2290.65,
+      "max_loaded_model_mib": 2290.65,
+      "mean_model_vram_mib": 2290.65,
+      "mean_app_rss_mib": 37.234,
+      "max_app_rss_mib": 58.72,
+      "visible_answered_count": 9,
+      "abstention_count": 16,
+      "reason_counts": {
+        "invalid_quote": 11,
+        "answered": 9,
+        "invalid_citation": 2,
+        "model_abstained": 3
+      },
+      "category_results": {
+        "easy": {
+          "correct": 2,
+          "n": 10
+        },
+        "hard": {
+          "correct": 0,
+          "n": 10
+        },
+        "absent": {
+          "correct": 3,
+          "n": 5
+        }
+      }
+    }
+  }
+}

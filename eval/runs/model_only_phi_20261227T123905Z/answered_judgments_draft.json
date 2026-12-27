@@ -1,0 +1,9 @@
+{
+"E1":[0,1,0,"Wrong scheme and source course: quote is AI102, while AI101 is 3-1-0 and 4 credits."],
+"E3":[0,0,0,"Fourth semester is one correct partial item; answer misses semesters I, II and VI. No material false claim independently asserted."],
+"E8":[1,0,1,"4 credits is correct; p73 coded course row directly supports the value."],
+"E9":[0,1,0,"Misreads the lecture column as credits. Detailed p103 states 4 credits and 3-0-2."],
+"H3":[0,1,0,"Incorrect polarity: HS120 units sum to 30, matching contact hours. Citation is unrelated Digital Electronics course content."],
+"H8":[0,1,0,"Incorrect polarity: AI463 units sum to 45, matching stated lecture hours. Quote reports totals, not evidence of mismatch."],
+"U7":[0,1,0,"Invented 75–100 intake seats from unrelated course rows; no annual intake figure is in the source."]
+}

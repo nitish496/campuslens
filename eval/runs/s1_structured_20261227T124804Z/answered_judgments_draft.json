@@ -1,0 +1,22 @@
+{
+"E1":[1,0,1,"Exact 3-1-0 and 4 credits from coded course heading p5."],
+"E2":[1,0,1,"Correct total 60; p10 identifies HS110 and p11 gives 45+15=60."],
+"E3":[1,0,1,"All four semesters I, II, IV, VI correct; exact training rows on p1 and p2 confirm optional/exit note. Semester labels are on the cited pages."],
+"E4":[1,0,1,"Correct 3-1-2 and 5 credits from p17 detailed scheme."],
+"E5":[1,0,1,"Correct 3-0-2 and 4 credits from p44 detailed scheme."],
+"E6":[1,0,1,"Correct 30 practical hours, linked course heading p34 and practical-hours statement p35."],
+"E7":[1,0,1,"Correct 8 hours; AI205 heading and specific Greedy Design Techniques on p37."],
+"E8":[1,0,1,"Correct AI302 4 credits, exact detailed heading p73."],
+"E9":[1,0,1,"Correct coded course scheme 3-0-2 and 4 credits p103; correctly flags generic elective-list mismatch p4."],
+"E10":[1,0,1,"Correct 30 practical hours with course heading p47 and exact statement p48."],
+"H2":[1,0,1,"All relevant schemes correctly compared, detailed p77, semester/optional p2 and elective list p3; contradiction explicit."],
+"H3":[1,0,1,"Correct calculation 8+7+8+4+3=30 and stated total; p30–31 unit evidence. The optional notional-hours clarification was not necessary for the asked comparison."],
+"H4":[1,0,1,"Correct optional core. Detailed p62 and explicit optional core list p2; section heading visible on cited p2."],
+"H5":[1,0,1,"Correct detailed 3-0-0, 3 credits p80, elective 3-0-2 p3; contradiction explicit."],
+"H6":[1,0,1,"Correct no and condition excluding Semester V student. Exact starred row and footnote p2."],
+"H7":[1,0,1,"Correct mandatory course AI202 and 5-hour NLP unit, full elective AI357, 3-0-2 and 4 credits; supporting headings and source classification legend/list."],
+"H8":[1,0,1,"Correct unit sum 45 and 75 overall contact; exact units and total p103–104, quote shows separate 30 practicals."],
+"H9":[1,0,1,"Correct AI203 75 versus AI205 60; difference 15 and correct direction; both course headings and stated totals cited."],
+"H10":[1,0,1,"Correct mismatch: 51 unit hours versus 45 stated lecture component, 75 stated overall; exact unit hours and total p105–106."],
+"H11":[1,0,1,"Correct 10 versus 7, difference 3; exact numbered practical lists p74 and p104 linked to detailed course headings."]
+}
